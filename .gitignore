@@ -1,0 +1,10 @@
+*.pyc
+*cache*
+.venv/
+.DS*
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json

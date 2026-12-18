@@ -1,0 +1,4 @@
+method,recall1,recall3,recall5,mrr
+tfidf,0.84,0.96,0.96,0.89
+bm25,0.84,0.96,0.96,0.89
+blend,0.84,0.96,0.96,0.89
